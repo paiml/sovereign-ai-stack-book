@@ -280,3 +280,7 @@ MIT License — see [LICENSE](LICENSE) for details.
 ---
 
 **Sovereign AI Stack Book** — CODE IS THE WAY.
+
+<!-- FUNNEL-001 footer: replace sovereign-ai-stack-book with the repo name -->
+---
+📚 **Learn this hands-on:** [Pragmatic AI Labs courses on Coursera](https://www.coursera.org/partners/pragmatic-ai-labs?utm_source=github&utm_medium=readme&utm_campaign=funnel_2026q4&utm_content=sovereign-ai-stack-book) · ✉ [Free newsletter](https://ds500.paiml.com/mailing?utm_source=github&utm_medium=readme&utm_campaign=funnel_2026q4&utm_content=sovereign-ai-stack-book)
